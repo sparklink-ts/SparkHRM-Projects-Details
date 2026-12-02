@@ -1,5 +1,5 @@
 
-***-::Hospital Management System (HMS) (Ongoing project)::-***
+***-::Hospital Management System (SparkHMS)::-***
 
 **Cloud based Hospital Management System (CHMS)** 
 
