@@ -1,4 +1,10 @@
-**-::  SparkHRM Technology Stacks::-**
+<!--
+SPDX-FileCopyrightText: © 2026 SparkLink Technology Services
+SPDX-License-Identifier: Proprietary
+-->
+
+# SparkHRM Technology Stacks
+
 
 
 
@@ -31,3 +37,6 @@
 **IDE:**           
 
                               IntelliJ IDEA                                                                                                                          
+
+---
+&copy; 2026 SparkLink Technology Services All rights reserved.
