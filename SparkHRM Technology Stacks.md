@@ -6,4 +6,6 @@
 **Database:**
                    MySQL Database                                                                                                             
 **Server:**
-                   Apache Tomcat Application Server                                                                                                                                                                                                                                       **IDE:**           IntelliJ IDEA                                                                                                                          
+                   Apache Tomcat Application Server                                                                                                         
+                   
+**IDE:**           IntelliJ IDEA                                                                                                                          
