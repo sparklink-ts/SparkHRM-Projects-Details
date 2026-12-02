@@ -1,4 +1,4 @@
-***-:::: HR Management System (HRMS) (Ongoing project) :::-***
+***-:::: SparkLink HR Management System (SparkHRM) :::-***
 
 
 
