@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: © 2026 SparkLink Technology Services
+SPDX-FileCopyrightText: © 2026 SparkHRM
 SPDX-License-Identifier: Proprietary
 -->
 
@@ -12,4 +12,4 @@ The **SparkLink HR Management System (SparkHRM)** is a software application desi
 
 
 ---
-&copy; 2026 SparkLink Technology Services All rights reserved.
+&copy; 2026 SparkHRM All rights reserved.
