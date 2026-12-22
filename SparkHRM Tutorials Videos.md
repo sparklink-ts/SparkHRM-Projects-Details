@@ -8,5 +8,7 @@ SPDX-License-Identifier: Proprietary
 
 *SparkHRM Starter Video:*   https://youtu.be/nrQPMyJGM6E
 
+*SparkHRM - Create master data for employee job information:*   https://youtu.be/oLX2-VJNrGc
+
 ---
 &copy; 2026 SparkHRM All rights reserved.
